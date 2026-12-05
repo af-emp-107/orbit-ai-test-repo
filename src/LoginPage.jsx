@@ -38,7 +38,7 @@ export default function LoginPage({ auth }) {
     <form className="login-page" onSubmit={handleSubmit} noValidate>
       <h1>Sign in</h1>
       {error.error ? (
-        <p className="login-error" role="alert" aria-live="assertive">
+        <p id="login-error" className="login-error" role="alert" aria-live="assertive">
           {error.error}
         </p>
       ) : null}
